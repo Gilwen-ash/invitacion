@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#557b9b">
+  <meta name="description" content="Invitación de boda de Leidy y César">
+  <title>Leidy & César | Nuestra boda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="cover" id="portada" aria-label="Sobre de invitación">
+      
+      <div class="cover-inner">
+        <button class="envelope-button" id="openInvitation" aria-label="Abrir invitación">
+          <span class="envelope">
+            <span class="envelope-flap"></span>
+            <span class="wax-seal"></span>
+            <span class="envelope-hint">DA CLIC PARA ABRIR</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="invitation" id="invitation">
+      <div class="paper">
+        <img class="deco d-tl" src="flores-arriba.webp" alt=""><img class="deco d-br" src="flores-abajo.webp" alt="">
+        <div class="ornament">✧</div>
+        <p class="eyebrow">CON LA BENDICIÓN DE DIOS Y NUESTRAS FAMILIAS</p>
+        <p class="eyebrow">¡NOS CASAMOS!</p>
+        <h2 class="script-names">Leidy <span>&</span> César</h2>
+        <p class="intro">Hay momentos en la vida que merecen ser compartidos.<br>Nos encantaría que nos acompañaras a celebrar el comienzo de nuestra historia juntos.</p>
+
+        <div class="guest-info">
+          <p class="guest-cover-name" id="coverGuestName"></p>
+          <p class="cover-foot">HEMOS RESERVADO <strong id="coverSeats">2</strong> CUPO(S) PARA TI</p>
+        </div>
+
+        <div class="date-panel">
+          <p class="date-line" id="weddingDateText">[DÍA] · [MES] · [AÑO]</p>
+          <p class="time-line" id="weddingTimeText">[HORA DE LA CEREMONIA]</p>
+          <p class="countdown" id="countdown"></p>
+        </div>
+
+        <div class="details-grid">
+          <article class="detail-card">
+            <span class="detail-icon">♡</span>
+            <p class="eyebrow">CEREMONIA</p>
+            <h3 id="ceremonyName">[Lugar de la ceremonia]</h3>
+            <p id="ceremonyAddress">[Dirección de la ceremonia]</p>
+            <p class="detail-time" id="ceremonyTime">[Hora]</p>
+            <a class="text-link" id="ceremonyMap" href="#" target="_blank" rel="noopener">VER UBICACIÓN ↗</a>
+          </article>
+          <article class="detail-card">
+            <span class="detail-icon">✧</span>
+            <p class="eyebrow">RECEPCIÓN</p>
+            <h3 id="receptionName">[Lugar de la recepción]</h3>
+            <p id="receptionAddress">[Dirección de la recepción]</p>
+            <p class="detail-time" id="receptionTime">[Hora]</p>
+            <a class="text-link" id="receptionMap" href="#" target="_blank" rel="noopener">VER UBICACIÓN ↗</a>
+          </article>
+        </div>
+
+        <section class="info-section">
+          <h3>Código de vestimenta</h3>
+          <p class="large-copy" id="dressCode">Formal / Elegante</p>
+          <p class="muted" id="dressNote">Agradecemos evitar el color reservado para los novios.</p>
+        </section>
+
+        <section class="info-section gift-section">
+          <div class="gift-icon">✉</div>
+          <p class="eyebrow">LLUVIA DE SOBRES</p>
+          <h3>Su compañía es nuestro mejor regalo.</h3>
+          <p>Lo más importante para nosotros es compartir este día con ustedes. Pero si desean tener un detalle con nosotros, recibiremos con mucho cariño un sobre.</p>
+        </section>
+
+        <section class="rsvp-section" id="confirmacion">
+          <p class="eyebrow">QUEREMOS CONTAR CONTIGO</p>
+          <h3>Confirma tu asistencia</h3>
+          <p class="guest-greeting" id="guestGreeting"></p>
+          <p class="muted seats-copy">Esta invitación está reservada para <strong id="seatsText">2 personas</strong>.</p>
+          <form id="rsvpForm">
+            <button type="submit" class="confirm-button">CONFIRMAR POR WHATSAPP</button>
+            <button type="button" class="confirm-button" id="formButton">CONFIRMAR EN CUESTIONARIO DE GOOGLE</button>
+            <p class="form-note" id="formNote">Elige la opción que prefieras para confirmar tu asistencia.</p>
+          </form>
+        </section>
+        <footer>
+          <p class="script-names footer-names">Leidy <span>&</span> César</p>
+          <p>¡Gracias por ser parte de nuestra historia!</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
